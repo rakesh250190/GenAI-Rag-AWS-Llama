@@ -1,11 +1,11 @@
 provider "aws" {
-  profile = "kubernetes_731174283357"
+  profile = "<AWS CLI Profile>"
 }
 
 terraform {
   backend "s3" {
-    bucket  = "terraform-backend-731174283357-ap-south-1-an"
+    bucket  = "<update S3 bucket name>"
     key     = "terraform.tfstate"
-    profile = "kubernetes_731174283357"
+    profile = "<AWS CLI Profile>"
   }
 }
